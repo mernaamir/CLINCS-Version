@@ -1,0 +1,70 @@
+{
+  "branches": {
+    "hawalli": {
+      "offers": [
+        {
+          "id": "o-whitening",
+          "percent": 20,
+          "speciality": "s-cosmetic",
+          "services": ["v-whitening"],
+          "from": "2026-11-29",
+          "to": "2027-01-15",
+          "booked": 2
+        },
+        {
+          "id": "o-checkup",
+          "percent": 15,
+          "speciality": "s-general",
+          "services": ["v-checkup", "v-cleaning"],
+          "from": "2027-01-01",
+          "to": "2027-01-31",
+          "booked": 0
+        },
+        {
+          "id": "o-ortho",
+          "percent": 30,
+          "text": "خصم على أول جلسة تقويم",
+          "from": "2026-11-01",
+          "to": "2026-12-31",
+          "paused": true,
+          "booked": 1
+        },
+        {
+          "id": "o-wisdom",
+          "percent": 10,
+          "speciality": "s-surgery",
+          "services": ["v-wisdom"],
+          "from": "2026-09-01",
+          "to": "2026-09-30",
+          "booked": 4
+        }
+      ],
+      "ads": [
+        {
+          "id": "ad-most",
+          "type": "most_searched",
+          "start": "2026-12-13",
+          "weeks": 2,
+          "status": "new"
+        },
+        {
+          "id": "ad-banner-booked",
+          "type": "banner",
+          "start": "2026-11-01",
+          "weeks": 1,
+          "status": "booked",
+          "booked_from": "2026-11-03",
+          "booked_to": "2026-11-09"
+        },
+        {
+          "id": "ad-banner-declined",
+          "type": "banner",
+          "start": "2026-10-20",
+          "weeks": 2,
+          "status": "not_booked",
+          "message": "البنر محجوز بهالفترة. جرّبوا من ١٠ نوفمبر."
+        }
+      ]
+    }
+  }
+}

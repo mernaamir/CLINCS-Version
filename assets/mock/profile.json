@@ -1,0 +1,491 @@
+{
+  "logo": "logo-alnoor",
+  "governorates": [
+    {
+      "id": "capital",
+      "name": {
+        "ar": "العاصمة",
+        "en": "Capital"
+      },
+      "areas": [
+        {
+          "id": "sharq",
+          "name": {
+            "ar": "شرق",
+            "en": "Sharq"
+          }
+        },
+        {
+          "id": "dasman",
+          "name": {
+            "ar": "دسمان",
+            "en": "Dasman"
+          }
+        },
+        {
+          "id": "qadsia",
+          "name": {
+            "ar": "القادسية",
+            "en": "Qadsia"
+          }
+        },
+        {
+          "id": "shuwaikh",
+          "name": {
+            "ar": "الشويخ",
+            "en": "Shuwaikh"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hawalli",
+      "name": {
+        "ar": "حولي",
+        "en": "Hawalli"
+      },
+      "areas": [
+        {
+          "id": "hawalli",
+          "name": {
+            "ar": "حولي",
+            "en": "Hawalli"
+          }
+        },
+        {
+          "id": "salmiya",
+          "name": {
+            "ar": "السالمية",
+            "en": "Salmiya"
+          }
+        },
+        {
+          "id": "jabriya",
+          "name": {
+            "ar": "الجابرية",
+            "en": "Jabriya"
+          }
+        },
+        {
+          "id": "mishref",
+          "name": {
+            "ar": "مشرف",
+            "en": "Mishref"
+          }
+        },
+        {
+          "id": "rumaithiya",
+          "name": {
+            "ar": "الرميثية",
+            "en": "Rumaithiya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farwaniya",
+      "name": {
+        "ar": "الفروانية",
+        "en": "Farwaniya"
+      },
+      "areas": [
+        {
+          "id": "farwaniya",
+          "name": {
+            "ar": "الفروانية",
+            "en": "Farwaniya"
+          }
+        },
+        {
+          "id": "khaitan",
+          "name": {
+            "ar": "خيطان",
+            "en": "Khaitan"
+          }
+        },
+        {
+          "id": "jleeb",
+          "name": {
+            "ar": "جليب الشيوخ",
+            "en": "Jleeb Al-Shuyoukh"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ahmadi",
+      "name": {
+        "ar": "الأحمدي",
+        "en": "Ahmadi"
+      },
+      "areas": [
+        {
+          "id": "ahmadi",
+          "name": {
+            "ar": "الأحمدي",
+            "en": "Ahmadi"
+          }
+        },
+        {
+          "id": "mangaf",
+          "name": {
+            "ar": "المنقف",
+            "en": "Mangaf"
+          }
+        },
+        {
+          "id": "fahaheel",
+          "name": {
+            "ar": "الفحيحيل",
+            "en": "Fahaheel"
+          }
+        },
+        {
+          "id": "abu-halifa",
+          "name": {
+            "ar": "أبو حليفة",
+            "en": "Abu Halifa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jahra",
+      "name": {
+        "ar": "الجهراء",
+        "en": "Jahra"
+      },
+      "areas": [
+        {
+          "id": "jahra",
+          "name": {
+            "ar": "الجهراء",
+            "en": "Jahra"
+          }
+        },
+        {
+          "id": "saad-abdullah",
+          "name": {
+            "ar": "سعد العبدالله",
+            "en": "Saad Al-Abdullah"
+          }
+        },
+        {
+          "id": "qasr",
+          "name": {
+            "ar": "القصر",
+            "en": "Qasr"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mubarak",
+      "name": {
+        "ar": "مبارك الكبير",
+        "en": "Mubarak Al-Kabeer"
+      },
+      "areas": [
+        {
+          "id": "sabah-salem",
+          "name": {
+            "ar": "صباح السالم",
+            "en": "Sabah Al-Salem"
+          }
+        },
+        {
+          "id": "qurain",
+          "name": {
+            "ar": "القرين",
+            "en": "Qurain"
+          }
+        },
+        {
+          "id": "adan",
+          "name": {
+            "ar": "العدان",
+            "en": "Adan"
+          }
+        }
+      ]
+    }
+  ],
+  "insurers": [
+    {
+      "id": "gig",
+      "name": {
+        "ar": "الخليج للتأمين",
+        "en": "Gulf Insurance"
+      }
+    },
+    {
+      "id": "warba",
+      "name": {
+        "ar": "وربة للتأمين",
+        "en": "Warba Insurance"
+      }
+    },
+    {
+      "id": "kic",
+      "name": {
+        "ar": "الكويتية للتأمين",
+        "en": "Kuwait Insurance"
+      }
+    },
+    {
+      "id": "ahleia",
+      "name": {
+        "ar": "الأهلية للتأمين",
+        "en": "Al Ahleia Insurance"
+      }
+    },
+    {
+      "id": "takaful",
+      "name": {
+        "ar": "التكافل الدولية",
+        "en": "Takaful International"
+      }
+    },
+    {
+      "id": "wethaq",
+      "name": {
+        "ar": "وثاق للتأمين التكافلي",
+        "en": "Wethaq Takaful"
+      }
+    }
+  ],
+  "branches": {
+    "hawalli": {
+      "name": {
+        "ar": "فرع حولي",
+        "en": "Hawalli Branch"
+      },
+      "governorate": "hawalli",
+      "area": "hawalli",
+      "address": {
+        "ar": "قطعة ٣، شارع ١٢، مبنى ٧",
+        "en": "Block 3, Street 12, Building 7"
+      },
+      "phone": "22614480",
+      "maps_url": "https://maps.app.goo.gl/q8HwXn3Lp2Rk5Tz7A",
+      "maps_resolved": true,
+      "hours": {
+        "sun": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "mon": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "13:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "fri": [],
+        "sat": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      },
+      "insurers": [
+        "gig",
+        "warba",
+        "ahleia"
+      ],
+      "branch_image": "img-hawalli",
+      "gallery": [
+        "g-hawalli-1",
+        "g-hawalli-2",
+        "g-hawalli-3"
+      ]
+    },
+    "jahra": {
+      "name": {
+        "ar": "فرع الجهراء",
+        "en": "Jahra Branch"
+      },
+      "governorate": "jahra",
+      "area": "jahra",
+      "address": {
+        "ar": "قطعة ١، شارع الجهراء، مجمع النور",
+        "en": "Block 1, Jahra Street, Alnoor Complex"
+      },
+      "phone": "24557310",
+      "maps_url": "https://maps.app.goo.gl/Vt6Jr2KcW9mPq4Ls8",
+      "maps_resolved": true,
+      "hours": {
+        "sun": [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        "mon": [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        "fri": [],
+        "sat": []
+      },
+      "insurers": [
+        "gig"
+      ],
+      "gallery": []
+    },
+    "mangaf": {
+      "name": {
+        "ar": "فرع المنقف",
+        "en": "Mangaf Branch"
+      },
+      "governorate": "ahmadi",
+      "area": "mangaf",
+      "address": {
+        "ar": "قطعة ٤، شارع ٢٠، مبنى ١٥",
+        "en": ""
+      },
+      "phone": "23726615",
+      "maps_url": "https://maps.google.com/?q=",
+      "maps_resolved": false,
+      "hours": {
+        "sun": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "mon": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "fri": [],
+        "sat": []
+      },
+      "insurers": [],
+      "gallery": []
+    },
+    "salmiya": {
+      "name": {
+        "ar": "فرع السالمية",
+        "en": "Salmiya Branch"
+      },
+      "governorate": "hawalli",
+      "area": "salmiya",
+      "address": {
+        "ar": "شارع سالم المبارك، برج الفنار، الدور ٤",
+        "en": "Salem Al-Mubarak Street, Al Fanar Tower, Floor 4"
+      },
+      "phone": "25713390",
+      "maps_url": "https://maps.app.goo.gl/Hs3Pq9Rw2Xn7Kd5Y6",
+      "maps_resolved": true,
+      "hours": {
+        "sun": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "mon": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "fri": [],
+        "sat": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      },
+      "insurers": [
+        "warba",
+        "kic"
+      ],
+      "gallery": []
+    }
+  }
+}

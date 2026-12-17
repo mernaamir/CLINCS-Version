@@ -1,0 +1,119 @@
+{
+  "notifications": [
+    {
+      "id": "n-1048",
+      "branch_id": "hawalli",
+      "kind": "booking",
+      "minutes_ago": 12,
+      "appointment": {
+        "number": 1048,
+        "at_day": 1,
+        "at_time": "16:30",
+        "patient_name": "لولوة المطيري",
+        "holder_name": "عبدالله المطيري",
+        "holder_relation": "الأب",
+        "phone": "50001846",
+        "doctor_name": "فهد الرشيدي",
+        "speciality": "تقويم الأسنان"
+      }
+    },
+    {
+      "id": "n-1047",
+      "branch_id": "hawalli",
+      "kind": "booking",
+      "minutes_ago": 50,
+      "appointment": {
+        "number": 1047,
+        "at_day": 0,
+        "at_time": "19:00",
+        "patient_name": "حصة الدوسري",
+        "phone": "50002291",
+        "doctor_name": "سارة العنزي",
+        "speciality": "طب الأسنان العام"
+      }
+    },
+    {
+      "id": "n-1041",
+      "branch_id": "hawalli",
+      "kind": "booking",
+      "read": true,
+      "received_day": -1,
+      "received_time": "21:15",
+      "appointment": {
+        "number": 1041,
+        "at_day": 2,
+        "at_time": "10:30",
+        "patient_name": "يوسف الكندري",
+        "holder_name": "مريم الكندري",
+        "holder_relation": "الأم",
+        "phone": "50003374",
+        "doctor_name": "نورة الشمري",
+        "speciality": "طب أسنان الأطفال"
+      }
+    },
+    {
+      "id": "n-e312",
+      "branch_id": "hawalli",
+      "kind": "emergency",
+      "minutes_ago": 4,
+      "emergency_number": 312,
+      "patient_name": "خالد العنزي"
+    },
+    {
+      "id": "n-c1039",
+      "branch_id": "hawalli",
+      "kind": "patientCancelled",
+      "minutes_ago": 35,
+      "appointment": {
+        "number": 1039,
+        "at_day": 1,
+        "at_time": "11:00",
+        "patient_name": "بدر الفضلي"
+      }
+    },
+    {
+      "id": "n-d1036",
+      "branch_id": "hawalli",
+      "kind": "accountDeleted",
+      "read": true,
+      "minutes_ago": 190,
+      "appointment": { "number": 1036, "at_day": 3, "at_time": "17:00" }
+    },
+    {
+      "id": "n-a-insurance",
+      "branch_id": "hawalli",
+      "kind": "insuranceUpdated",
+      "minutes_ago": 240
+    },
+    {
+      "id": "n-a-emergency-off",
+      "branch_id": "hawalli",
+      "kind": "adminEmergencyOff",
+      "read": true,
+      "received_day": -1,
+      "received_time": "13:40"
+    },
+    {
+      "id": "n-a-ad",
+      "branch_id": "hawalli",
+      "kind": "adBooked",
+      "read": true,
+      "received_day": -2,
+      "received_time": "12:00",
+      "ad_from_day": 5,
+      "ad_to_day": 11
+    },
+    {
+      "id": "n-c1029",
+      "branch_id": "jahra",
+      "kind": "patientCancelled",
+      "minutes_ago": 70,
+      "appointment": {
+        "number": 1029,
+        "at_day": 2,
+        "at_time": "09:30",
+        "patient_name": "مشاري العجمي"
+      }
+    }
+  ]
+}

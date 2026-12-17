@@ -1,0 +1,314 @@
+{
+  "branches": {
+    "hawalli": {
+      "appointments": [
+        {
+          "id": "a-1029",
+          "number": 1029,
+          "offset_minutes": -180,
+          "status": "attended",
+          "patient_name": "عبدالرحمن الشمري",
+          "birth_date": "1988-09-03",
+          "phone": "50004182",
+          "doctor_id": "d-fahad",
+          "doctor_name": "فهد الرشيدي",
+          "speciality": "تقويم الأسنان",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "source": "app",
+          "gender": "male"
+        },
+        {
+          "id": "a-1030",
+          "number": 1030,
+          "offset_minutes": -150,
+          "status": "cancelled",
+          "patient_name": "بدر الفضلي",
+          "birth_date": "1995-02-17",
+          "phone": "50006620",
+          "doctor_id": "d-sara",
+          "doctor_name": "سارة العنزي",
+          "speciality": "طب الأسنان العام",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "source": "app",
+          "gender": "male"
+        },
+        {
+          "id": "a-1031",
+          "number": 1031,
+          "offset_minutes": -120,
+          "status": "confirmed",
+          "patient_name": "نورة العجمي",
+          "birth_date": "2015-04-12",
+          "holder_name": "سالم العجمي",
+          "holder_relation": "ابنة",
+          "phone": "50007315",
+          "doctor_id": "d-noura",
+          "doctor_name": "نورة الشمري",
+          "speciality": "طب أسنان الأطفال",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": true
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "reports": [
+            {
+              "title": "تقرير أشعة الأسنان",
+              "kind": "PDF"
+            }
+          ],
+          "source": "app",
+          "gender": "female"
+        },
+        {
+          "id": "a-1032",
+          "number": 1032,
+          "offset_minutes": -90,
+          "status": "notAttended",
+          "patient_name": "ريم الشمري",
+          "birth_date": "1991-11-25",
+          "phone": "50002908",
+          "doctor_id": "d-sara",
+          "doctor_name": "سارة العنزي",
+          "speciality": "طب الأسنان العام",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "source": "app",
+          "gender": "female"
+        },
+        {
+          "id": "a-1033",
+          "number": 1033,
+          "offset_minutes": -30,
+          "status": "confirmed",
+          "patient_name": "محمد الكندري",
+          "birth_date": "1979-06-08",
+          "phone": "50005541",
+          "doctor_id": "d-fahad",
+          "doctor_name": "فهد الرشيدي",
+          "speciality": "تقويم الأسنان",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": true
+            }
+          ],
+          "source": "app",
+          "gender": "male"
+        },
+        {
+          "id": "p-hawalli-1",
+          "offset_minutes": 0,
+          "status": "confirmed",
+          "source": "phone",
+          "patient_name": "جاسم البلوشي",
+          "birth_date": "1983-01-30",
+          "phone": "50008874",
+          "doctor_id": "d-sara",
+          "doctor_name": "سارة العنزي",
+          "speciality": "طب الأسنان العام"
+        },
+        {
+          "id": "a-1040",
+          "number": 1040,
+          "offset_minutes": 30,
+          "status": "confirmed",
+          "patient_name": "دانة المطيري",
+          "birth_date": "2001-07-19",
+          "phone": "50003127",
+          "doctor_id": "d-noura",
+          "doctor_name": "نورة الشمري",
+          "speciality": "طب أسنان الأطفال",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "source": "app",
+          "gender": "female"
+        },
+        {
+          "id": "a-1044",
+          "number": 1044,
+          "offset_minutes": 120,
+          "status": "confirmed",
+          "patient_name": "يوسف الفضلي",
+          "birth_date": "2012-03-02",
+          "holder_name": "هدى الفضلي",
+          "holder_relation": "ابن",
+          "phone": "50009263",
+          "doctor_id": "d-fahad",
+          "doctor_name": "فهد الرشيدي",
+          "speciality": "تقويم الأسنان",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "source": "app",
+          "gender": "male"
+        },
+        {
+          "id": "a-1046",
+          "number": 1046,
+          "offset_minutes": 240,
+          "status": "confirmed",
+          "patient_name": "منيرة الهاجري",
+          "birth_date": "1969-12-14",
+          "phone": "50001579",
+          "doctor_id": "d-sara",
+          "doctor_name": "سارة العنزي",
+          "speciality": "طب الأسنان العام",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": true
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": true
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "source": "app",
+          "gender": "female"
+        }
+      ]
+    },
+    "jahra": {
+      "appointments": [
+        {
+          "id": "a-2011",
+          "number": 2011,
+          "offset_minutes": -60,
+          "status": "confirmed",
+          "source": "app",
+          "patient_name": "مشعل العتيبي",
+          "birth_date": "1986-05-21",
+          "phone": "50006093",
+          "doctor_id": "d-ali",
+          "doctor_name": "علي البلوشي",
+          "speciality": "طب الأسنان العام",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "gender": "male"
+        },
+        {
+          "id": "a-2014",
+          "number": 2014,
+          "offset_minutes": 90,
+          "status": "confirmed",
+          "source": "app",
+          "patient_name": "لطيفة الرومي",
+          "birth_date": "1993-08-09",
+          "phone": "50004736",
+          "doctor_id": "d-ali",
+          "doctor_name": "علي البلوشي",
+          "speciality": "طب الأسنان العام",
+          "answers": [
+            {
+              "question": "عندك حساسية من أي دواء؟",
+              "yes": false
+            },
+            {
+              "question": "تاخذ أدوية بشكل مستمر؟",
+              "yes": false
+            },
+            {
+              "question": "عندك مرض مزمن مثل السكر أو الضغط؟",
+              "yes": false
+            }
+          ],
+          "gender": "female"
+        }
+      ]
+    }
+  }
+}

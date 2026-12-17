@@ -1,0 +1,81 @@
+{
+  "clinic": {
+    "ar": "عيادة النور للأسنان",
+    "en": "Alnoor Dental Clinic"
+  },
+  "branches": [
+    {
+      "id": "hawalli",
+      "name": {
+        "ar": "حولي",
+        "en": "Hawalli"
+      },
+      "lifecycle": "published",
+      "request": "none",
+      "has_changes": true,
+      "emergency_on": true,
+      "emergency_live": true
+    },
+    {
+      "id": "salmiya",
+      "name": {
+        "ar": "السالمية",
+        "en": "Salmiya"
+      },
+      "lifecycle": "review",
+      "request": "none",
+      "has_changes": false
+    },
+    {
+      "id": "mangaf",
+      "name": {
+        "ar": "المنقف",
+        "en": "Mangaf"
+      },
+      "lifecycle": "approved",
+      "request": "none",
+      "has_changes": false
+    },
+    {
+      "id": "mishref",
+      "name": {
+        "ar": "مشرف",
+        "en": "Mishref"
+      },
+      "lifecycle": "rejected",
+      "request": "none",
+      "has_changes": false
+    },
+    {
+      "id": "ahmadi",
+      "name": {
+        "ar": "الأحمدي",
+        "en": "Ahmadi"
+      },
+      "lifecycle": "draft",
+      "request": "none",
+      "has_changes": false
+    },
+    {
+      "id": "jahra",
+      "name": {
+        "ar": "الجهراء",
+        "en": "Jahra"
+      },
+      "lifecycle": "frozen",
+      "request": "none",
+      "has_changes": false
+    },
+    {
+      "id": "farwaniya",
+      "name": {
+        "ar": "الفروانية",
+        "en": "Farwaniya"
+      },
+      "lifecycle": "deleted",
+      "request": "none",
+      "has_changes": false,
+      "restore_days_left": 442
+    }
+  ]
+}

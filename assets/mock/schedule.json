@@ -1,0 +1,972 @@
+{
+  "branches": {
+    "hawalli": {
+      "specialities": [
+        {
+          "id": "s-ortho",
+          "name": {
+            "ar": "تقويم الأسنان",
+            "en": "Orthodontics"
+          },
+          "services": [
+            {
+              "id": "v-metal",
+              "name": {
+                "ar": "تقويم معدني",
+                "en": "Metal braces"
+              }
+            },
+            {
+              "id": "v-clear",
+              "name": {
+                "ar": "تقويم شفاف",
+                "en": "Clear aligners"
+              }
+            },
+            {
+              "id": "v-retainer",
+              "name": {
+                "ar": "مثبت بعد التقويم",
+                "en": "Retainer"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-cosmetic",
+          "name": {
+            "ar": "طب الأسنان التجميلي",
+            "en": "Cosmetic dentistry"
+          },
+          "services": [
+            {
+              "id": "v-whitening",
+              "name": {
+                "ar": "تبييض",
+                "en": "Whitening"
+              }
+            },
+            {
+              "id": "v-veneers",
+              "name": {
+                "ar": "فينير",
+                "en": "Veneers"
+              }
+            },
+            {
+              "id": "v-smile",
+              "name": {
+                "ar": "ابتسامة هوليود",
+                "en": "Hollywood smile"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-general",
+          "name": {
+            "ar": "طب الأسنان العام",
+            "en": "General dentistry"
+          },
+          "services": [
+            {
+              "id": "v-checkup",
+              "name": {
+                "ar": "فحص",
+                "en": "Check-up"
+              }
+            },
+            {
+              "id": "v-cleaning",
+              "name": {
+                "ar": "تنظيف",
+                "en": "Cleaning"
+              }
+            },
+            {
+              "id": "v-filling",
+              "name": {
+                "ar": "حشوة",
+                "en": "Filling"
+              }
+            },
+            {
+              "id": "v-root",
+              "name": {
+                "ar": "علاج عصب",
+                "en": "Root canal treatment"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-kids",
+          "name": {
+            "ar": "طب أسنان الأطفال",
+            "en": "Paediatric dentistry"
+          },
+          "services": [
+            {
+              "id": "v-kids-checkup",
+              "name": {
+                "ar": "فحص الأطفال",
+                "en": "Children's check-up"
+              }
+            },
+            {
+              "id": "v-fluoride",
+              "name": {
+                "ar": "فلورايد",
+                "en": "Fluoride"
+              }
+            },
+            {
+              "id": "v-kids-filling",
+              "name": {
+                "ar": "حشوات الأطفال",
+                "en": "Children's fillings"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-surgery",
+          "name": {
+            "ar": "جراحة الفم والوجه والفكين",
+            "en": "Oral and maxillofacial surgery"
+          },
+          "services": [
+            {
+              "id": "v-wisdom",
+              "name": {
+                "ar": "خلع ضرس العقل",
+                "en": "Wisdom tooth removal"
+              }
+            },
+            {
+              "id": "v-surgical",
+              "name": {
+                "ar": "خلع جراحي",
+                "en": "Surgical extraction"
+              }
+            }
+          ]
+        }
+      ],
+      "doctors": [
+        {
+          "id": "d-fahad",
+          "name": {
+            "ar": "فهد الرشيدي",
+            "en": "Fahad Alrashidi"
+          },
+          "gender": "male",
+          "title": {
+            "ar": "استشاري",
+            "en": "Consultant"
+          },
+          "bio": {
+            "ar": "استشاري تقويم أسنان، يعالج الكبار والمراهقين بالتقويم المعدني والشفاف.",
+            "en": "Consultant orthodontist treating adults and teenagers with metal braces and clear aligners."
+          },
+          "instagram": "https://instagram.com/dr.fahad.ortho",
+          "certificates": [
+            {
+              "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+              "en": "Bachelor of Dental Surgery"
+            },
+            {
+              "ar": "ماجستير تقويم الأسنان",
+              "en": "Master's in Orthodontics"
+            }
+          ],
+          "memberships": [
+            {
+              "speciality_id": "s-ortho",
+              "services": [
+                "v-metal",
+                "v-clear",
+                "v-retainer"
+              ]
+            },
+            {
+              "speciality_id": "s-cosmetic",
+              "services": [
+                "v-whitening",
+                "v-veneers"
+              ]
+            }
+          ],
+          "week": {
+            "sun": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "mon": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "tue": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "wed": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "thu": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "fri": [],
+            "sat": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ]
+          },
+          "leaves": []
+        },
+        {
+          "id": "d-sara",
+          "name": {
+            "ar": "سارة العنزي",
+            "en": "Sara Alenezi"
+          },
+          "gender": "female",
+          "title": {
+            "ar": "أخصائية",
+            "en": "Specialist"
+          },
+          "bio": {
+            "ar": "أخصائية طب أسنان عام، تهتم بالفحص الدوري والوقاية.",
+            "en": "General dentistry specialist focused on regular check-ups and prevention."
+          },
+          "instagram": "",
+          "certificates": [
+            {
+              "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+              "en": "Bachelor of Dental Surgery"
+            }
+          ],
+          "memberships": [
+            {
+              "speciality_id": "s-general",
+              "services": [
+                "v-checkup",
+                "v-cleaning",
+                "v-filling",
+                "v-root"
+              ]
+            }
+          ],
+          "week": {
+            "sun": [
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30"
+            ],
+            "mon": [
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30"
+            ],
+            "tue": [
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30"
+            ],
+            "wed": [
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30"
+            ],
+            "thu": [
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30"
+            ],
+            "fri": [],
+            "sat": [
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30"
+            ]
+          },
+          "leaves": []
+        },
+        {
+          "id": "d-noura",
+          "name": {
+            "ar": "نورة الشمري",
+            "en": "Noura Alshammari"
+          },
+          "gender": "female",
+          "title": {
+            "ar": "أخصائية",
+            "en": "Specialist"
+          },
+          "bio": {
+            "ar": "أخصائية طب أسنان الأطفال، تستقبل الأطفال من عمر سنتين.",
+            "en": "Paediatric dentistry specialist seeing children from the age of two."
+          },
+          "instagram": "",
+          "certificates": [
+            {
+              "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+              "en": "Bachelor of Dental Surgery"
+            },
+            {
+              "ar": "دبلوم طب أسنان الأطفال",
+              "en": "Diploma in Paediatric Dentistry"
+            }
+          ],
+          "memberships": [
+            {
+              "speciality_id": "s-kids",
+              "services": [
+                "v-kids-checkup",
+                "v-fluoride",
+                "v-kids-filling"
+              ]
+            }
+          ],
+          "week": {
+            "sun": [
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "13:00",
+              "13:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "mon": [
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "13:00",
+              "13:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "tue": [
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "13:00",
+              "13:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "wed": [
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "13:00",
+              "13:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "thu": [
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30",
+              "13:00",
+              "13:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00"
+            ],
+            "fri": [],
+            "sat": []
+          },
+          "leaves": [
+            {
+              "id": "l-noura-1",
+              "from_day": 3,
+              "to_day": 3
+            }
+          ]
+        }
+      ],
+      "bookings": [
+        {
+          "id": "a-1101",
+          "number": 1101,
+          "doctor_id": "d-fahad",
+          "day": 1,
+          "time": "16:30",
+          "source": "app",
+          "patient_name": "حصة الدوسري",
+          "phone": "50002300",
+          "speciality": "تقويم الأسنان",
+          "gender": "female",
+          "birth_date": "1990-03-03"
+        },
+        {
+          "id": "p-hawalli-11",
+          "doctor_id": "d-fahad",
+          "day": 1,
+          "time": "17:00",
+          "source": "phone",
+          "patient_name": "عبدالله القحطاني",
+          "phone": "50002437",
+          "speciality": "تقويم الأسنان"
+        },
+        {
+          "id": "a-1102",
+          "number": 1102,
+          "doctor_id": "d-fahad",
+          "day": 1,
+          "time": "19:00",
+          "source": "app",
+          "patient_name": "مريم الصباح",
+          "phone": "50002574",
+          "speciality": "تقويم الأسنان",
+          "gender": "female",
+          "birth_date": "1997-08-14"
+        },
+        {
+          "id": "a-1103",
+          "number": 1103,
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "16:00",
+          "source": "app",
+          "patient_name": "خالد المطيري",
+          "phone": "50002711",
+          "speciality": "طب الأسنان التجميلي",
+          "gender": "male",
+          "birth_date": "1962-01-25"
+        },
+        {
+          "id": "p-hawalli-14",
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "16:30",
+          "source": "phone",
+          "patient_name": "فاطمة الكندري",
+          "phone": "50002848",
+          "speciality": "تقويم الأسنان"
+        },
+        {
+          "id": "a-1104",
+          "number": 1104,
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "17:00",
+          "source": "app",
+          "patient_name": "سلمان العجمي",
+          "phone": "50002985",
+          "speciality": "طب الأسنان التجميلي",
+          "gender": "male",
+          "birth_date": "1969-06-09"
+        },
+        {
+          "id": "a-1105",
+          "number": 1105,
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "17:30",
+          "source": "app",
+          "patient_name": "هيا الرشيدي",
+          "phone": "50003122",
+          "speciality": "تقويم الأسنان",
+          "gender": "female",
+          "birth_date": "1976-11-20"
+        },
+        {
+          "id": "a-1106",
+          "number": 1106,
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "18:00",
+          "source": "app",
+          "patient_name": "ناصر الشمري",
+          "phone": "50003259",
+          "speciality": "طب الأسنان التجميلي",
+          "gender": "male",
+          "birth_date": "1983-04-04"
+        },
+        {
+          "id": "p-hawalli-18",
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "18:30",
+          "source": "phone",
+          "patient_name": "غدير العنزي",
+          "phone": "50003396",
+          "speciality": "تقويم الأسنان"
+        },
+        {
+          "id": "a-1107",
+          "number": 1107,
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "19:00",
+          "source": "app",
+          "patient_name": "أحمد البلوشي",
+          "phone": "50003533",
+          "speciality": "طب الأسنان التجميلي",
+          "gender": "male",
+          "birth_date": "1990-09-15"
+        },
+        {
+          "id": "a-1108",
+          "number": 1108,
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "19:30",
+          "source": "app",
+          "patient_name": "لولوة الهاجري",
+          "phone": "50003670",
+          "speciality": "تقويم الأسنان",
+          "gender": "female",
+          "birth_date": "1997-02-26"
+        },
+        {
+          "id": "a-1109",
+          "number": 1109,
+          "doctor_id": "d-fahad",
+          "day": 2,
+          "time": "20:00",
+          "source": "app",
+          "patient_name": "بدرية العتيبي",
+          "phone": "50003807",
+          "speciality": "طب الأسنان التجميلي",
+          "gender": "female",
+          "birth_date": "1962-07-10"
+        },
+        {
+          "id": "a-1110",
+          "number": 1110,
+          "doctor_id": "d-fahad",
+          "day": 4,
+          "time": "16:00",
+          "source": "app",
+          "patient_name": "فيصل الدوسري",
+          "phone": "50003944",
+          "speciality": "طب الأسنان التجميلي",
+          "gender": "male",
+          "birth_date": "1969-12-21"
+        },
+        {
+          "id": "a-1111",
+          "number": 1111,
+          "doctor_id": "d-fahad",
+          "day": 4,
+          "time": "18:30",
+          "source": "app",
+          "patient_name": "شيخة المطيري",
+          "phone": "50004081",
+          "speciality": "طب الأسنان التجميلي",
+          "gender": "female",
+          "birth_date": "1976-05-05"
+        },
+        {
+          "id": "a-1112",
+          "number": 1112,
+          "doctor_id": "d-sara",
+          "day": 1,
+          "time": "09:30",
+          "source": "app",
+          "patient_name": "يعقوب الفضلي",
+          "phone": "50004218",
+          "speciality": "طب الأسنان العام",
+          "gender": "male",
+          "birth_date": "1983-10-16"
+        },
+        {
+          "id": "p-hawalli-25",
+          "doctor_id": "d-sara",
+          "day": 1,
+          "time": "16:00",
+          "source": "phone",
+          "patient_name": "دلال العازمي",
+          "phone": "50004355",
+          "speciality": "طب الأسنان العام"
+        },
+        {
+          "id": "a-1113",
+          "number": 1113,
+          "doctor_id": "d-sara",
+          "day": 1,
+          "time": "19:30",
+          "source": "app",
+          "patient_name": "حصة الدوسري",
+          "phone": "50002300",
+          "speciality": "طب الأسنان العام",
+          "gender": "female",
+          "birth_date": "1990-03-03"
+        },
+        {
+          "id": "a-1114",
+          "number": 1114,
+          "doctor_id": "d-noura",
+          "day": 1,
+          "time": "10:30",
+          "source": "app",
+          "patient_name": "عبدالله القحطاني",
+          "phone": "50004629",
+          "speciality": "طب أسنان الأطفال",
+          "gender": "male",
+          "birth_date": "1990-03-27"
+        },
+        {
+          "id": "a-1115",
+          "number": 1115,
+          "doctor_id": "d-noura",
+          "day": 1,
+          "time": "17:30",
+          "source": "app",
+          "patient_name": "مريم الصباح",
+          "phone": "50002574",
+          "speciality": "طب أسنان الأطفال",
+          "gender": "female",
+          "birth_date": "1997-08-14"
+        }
+      ],
+      "closed": [
+        {
+          "doctor_id": "d-sara",
+          "day": 0,
+          "offset_minutes": 150
+        },
+        {
+          "doctor_id": "d-fahad",
+          "day": 0,
+          "offset_minutes": 210
+        },
+        {
+          "doctor_id": "d-fahad",
+          "day": 1,
+          "time": "18:00"
+        }
+      ],
+      "taken_on_save": [
+        {
+          "doctor_id": "d-fahad",
+          "day": 0,
+          "offset_minutes": 270,
+          "patient_name": "شيماء الرومي",
+          "phone": "50007781",
+          "speciality": "تقويم الأسنان"
+        }
+      ]
+    },
+    "jahra": {
+      "specialities": [
+        {
+          "id": "s-general",
+          "name": {
+            "ar": "طب الأسنان العام",
+            "en": "General dentistry"
+          },
+          "services": [
+            {
+              "id": "v-checkup",
+              "name": {
+                "ar": "فحص",
+                "en": "Check-up"
+              }
+            },
+            {
+              "id": "v-cleaning",
+              "name": {
+                "ar": "تنظيف",
+                "en": "Cleaning"
+              }
+            },
+            {
+              "id": "v-filling",
+              "name": {
+                "ar": "حشوة",
+                "en": "Filling"
+              }
+            }
+          ]
+        }
+      ],
+      "doctors": [
+        {
+          "id": "d-ali",
+          "name": {
+            "ar": "علي البلوشي",
+            "en": "Ali Albloushi"
+          },
+          "gender": "male",
+          "title": {
+            "ar": "ممارس عام",
+            "en": "General practitioner"
+          },
+          "bio": {
+            "ar": "طبيب أسنان عام في فرع الجهراء.",
+            "en": "General dentist at the Jahra branch."
+          },
+          "instagram": "",
+          "certificates": [
+            {
+              "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+              "en": "Bachelor of Dental Surgery"
+            }
+          ],
+          "memberships": [
+            {
+              "speciality_id": "s-general",
+              "services": [
+                "v-checkup",
+                "v-cleaning"
+              ]
+            }
+          ],
+          "week": {
+            "sun": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30",
+              "21:00"
+            ],
+            "mon": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30",
+              "21:00"
+            ],
+            "tue": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30",
+              "21:00"
+            ],
+            "wed": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30",
+              "21:00"
+            ],
+            "thu": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30",
+              "21:00"
+            ],
+            "fri": [],
+            "sat": [
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30",
+              "20:00",
+              "20:30",
+              "21:00"
+            ]
+          },
+          "leaves": []
+        }
+      ],
+      "bookings": [],
+      "closed": [],
+      "taken_on_save": []
+    }
+  }
+}

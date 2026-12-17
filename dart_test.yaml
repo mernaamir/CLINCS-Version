@@ -1,0 +1,4 @@
+# Golden tests (alchemist) carry this tag; run them alone with
+# `flutter test --tags golden`.
+tags:
+  golden:

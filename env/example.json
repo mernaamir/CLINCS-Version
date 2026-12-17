@@ -1,0 +1,4 @@
+{
+  "APP_ENV": "dev",
+  "BASE_URL": "http://clinic.localhost:8000/v1/clinic"
+}
